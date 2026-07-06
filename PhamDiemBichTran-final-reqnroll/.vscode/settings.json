@@ -1,0 +1,18 @@
+{
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "*.feature": "${capture}.feature.cs"
+  },
+  "files.exclude": {
+    "**/obj/": true,
+    "**/bin/": true
+  },
+  "cucumber.glue": [
+    "Test/**/*.cs"
+  ],
+  "cucumber.features": [
+    "Test/**/*.feature"
+  ],
+  "liveServer.settings.port": 5501,
+  "dotnet.defaultSolution": "Test.slnx"
+}
